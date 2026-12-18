@@ -1,0 +1,317 @@
+[
+ {
+  "name": "Albania",
+  "airport": "Tirana International Airport Mother Teresa",
+  "ident": "LATI",
+  "latitude_deg": 41.4147,
+  "longitude_deg": 19.7206
+ },
+ {
+  "name": "Austria",
+  "airport": "Vienna International Airport",
+  "ident": "LOWW",
+  "latitude_deg": 48.110298,
+  "longitude_deg": 16.5697
+ },
+ {
+  "name": "Belarus",
+  "airport": "Minsk National Airport",
+  "ident": "UMMS",
+  "latitude_deg": 53.888071,
+  "longitude_deg": 28.039964
+ },
+ {
+  "name": "Belgium",
+  "airport": "Brussels Airport",
+  "ident": "EBBR",
+  "latitude_deg": 50.901402,
+  "longitude_deg": 4.48444
+ },
+ {
+  "name": "Bosnia and Herzegovina",
+  "airport": "Sarajevo International Airport",
+  "ident": "LQSA",
+  "latitude_deg": 43.8246,
+  "longitude_deg": 18.331499
+ },
+ {
+  "name": "Bulgaria",
+  "airport": "Sofia Airport",
+  "ident": "LBSF",
+  "latitude_deg": 42.696357,
+  "longitude_deg": 23.417671
+ },
+ {
+  "name": "Croatia",
+  "airport": "Zagreb Franjo Tuđman International Airport",
+  "ident": "LDZA",
+  "latitude_deg": 45.742901,
+  "longitude_deg": 16.0688
+ },
+ {
+  "name": "Czech Republic",
+  "airport": "Václav Havel Airport Prague",
+  "ident": "LKPR",
+  "latitude_deg": 50.100874,
+  "longitude_deg": 14.259911
+ },
+ {
+  "name": "Denmark",
+  "airport": "Copenhagen Kastrup Airport",
+  "ident": "EKCH",
+  "latitude_deg": 55.617900848389,
+  "longitude_deg": 12.656000137329
+ },
+ {
+  "name": "Estonia",
+  "airport": "Lennart Meri Tallinn Airport",
+  "ident": "EETN",
+  "latitude_deg": 59.413246,
+  "longitude_deg": 24.83264
+ },
+ {
+  "name": "Faroe Islands",
+  "airport": "Vágar Airport",
+  "ident": "EKVG",
+  "latitude_deg": 62.063256,
+  "longitude_deg": -7.275782
+ },
+ {
+  "name": "Finland",
+  "airport": "Helsinki Vantaa Airport",
+  "ident": "EFHK",
+  "latitude_deg": 60.318363,
+  "longitude_deg": 24.963341
+ },
+ {
+  "name": "France",
+  "airport": "Charles de Gaulle International Airport",
+  "ident": "LFPG",
+  "latitude_deg": 49.00896,
+  "longitude_deg": 2.554117
+ },
+ {
+  "name": "Germany",
+  "airport": "Frankfurt Main Airport",
+  "ident": "EDDF",
+  "latitude_deg": 50.026706,
+  "longitude_deg": 8.55835
+ },
+ {
+  "name": "Gibraltar",
+  "airport": "Gibraltar Airport",
+  "ident": "LXGB",
+  "latitude_deg": 36.151679,
+  "longitude_deg": -5.34978
+ },
+ {
+  "name": "Greece",
+  "airport": "Athens Eleftherios Venizelos International Airport",
+  "ident": "LGAV",
+  "latitude_deg": 37.936401,
+  "longitude_deg": 23.9445
+ },
+ {
+  "name": "Guernsey",
+  "airport": "Guernsey Airport",
+  "ident": "EGJB",
+  "latitude_deg": 49.435001,
+  "longitude_deg": -2.60197
+ },
+ {
+  "name": "Hungary",
+  "airport": "Budapest Liszt Ferenc International Airport",
+  "ident": "LHBP",
+  "latitude_deg": 47.43018,
+  "longitude_deg": 19.262393
+ },
+ {
+  "name": "Iceland",
+  "airport": "Keflavik International Airport",
+  "ident": "BIKF",
+  "latitude_deg": 63.985001,
+  "longitude_deg": -22.6056
+ },
+ {
+  "name": "Ireland",
+  "airport": "Dublin Airport",
+  "ident": "EIDW",
+  "latitude_deg": 53.428713,
+  "longitude_deg": -6.262121
+ },
+ {
+  "name": "Isle of Man",
+  "airport": "Isle of Man Airport",
+  "ident": "EGNS",
+  "latitude_deg": 54.083081,
+  "longitude_deg": -4.623871
+ },
+ {
+  "name": "Italy",
+  "airport": "Rome–Fiumicino Leonardo da Vinci International Airport",
+  "ident": "LIRF",
+  "latitude_deg": 41.804532,
+  "longitude_deg": 12.251998
+ },
+ {
+  "name": "Jersey",
+  "airport": "Jersey Airport",
+  "ident": "EGJJ",
+  "latitude_deg": 49.207901,
+  "longitude_deg": -2.19551
+ },
+ {
+  "name": "Kosovo",
+  "airport": "Priština Adem Jashari International Airport",
+  "ident": "BKPR",
+  "latitude_deg": 42.5728,
+  "longitude_deg": 21.035801
+ },
+ {
+  "name": "Latvia",
+  "airport": "Riga International Airport",
+  "ident": "EVRA",
+  "latitude_deg": 56.920752,
+  "longitude_deg": 23.970711
+ },
+ {
+  "name": "Lithuania",
+  "airport": "Vilnius International Airport",
+  "ident": "EYVI",
+  "latitude_deg": 54.634102,
+  "longitude_deg": 25.285801
+ },
+ {
+  "name": "Luxembourg",
+  "airport": "Luxembourg-Findel International Airport",
+  "ident": "ELLX",
+  "latitude_deg": 49.626845,
+  "longitude_deg": 6.212134
+ },
+ {
+  "name": "Malta",
+  "airport": "Malta International Airport",
+  "ident": "LMML",
+  "latitude_deg": 35.845932,
+  "longitude_deg": 14.491546
+ },
+ {
+  "name": "Moldova",
+  "airport": "Chişinău International Airport",
+  "ident": "LUKK",
+  "latitude_deg": 46.92774,
+  "longitude_deg": 28.931704
+ },
+ {
+  "name": "Montenegro",
+  "airport": "Podgorica Airport / Podgorica Golubovci Airbase",
+  "ident": "LYPG",
+  "latitude_deg": 42.359402,
+  "longitude_deg": 19.2519
+ },
+ {
+  "name": "Netherlands",
+  "airport": "Amsterdam Airport Schiphol",
+  "ident": "EHAM",
+  "latitude_deg": 52.308601,
+  "longitude_deg": 4.76389
+ },
+ {
+  "name": "North Macedonia",
+  "airport": "Skopje International Airport",
+  "ident": "LWSK",
+  "latitude_deg": 41.958087,
+  "longitude_deg": 21.622581
+ },
+ {
+  "name": "Norway",
+  "airport": "Oslo Airport",
+  "ident": "ENGM",
+  "latitude_deg": 60.193901,
+  "longitude_deg": 11.1004
+ },
+ {
+  "name": "Poland",
+  "airport": "Warsaw Chopin Airport",
+  "ident": "EPWA",
+  "latitude_deg": 52.165699,
+  "longitude_deg": 20.9671
+ },
+ {
+  "name": "Portugal",
+  "airport": "Lisbon Humberto Delgado Airport",
+  "ident": "LPPT",
+  "latitude_deg": 38.7813,
+  "longitude_deg": -9.13592
+ },
+ {
+  "name": "Romania",
+  "airport": "Bucharest Henri Coandă International Airport",
+  "ident": "LROP",
+  "latitude_deg": 44.571792,
+  "longitude_deg": 26.103285
+ },
+ {
+  "name": "Russia",
+  "airport": "Sheremetyevo International Airport",
+  "ident": "UUEE",
+  "latitude_deg": 55.977486,
+  "longitude_deg": 37.386677
+ },
+ {
+  "name": "Serbia",
+  "airport": "Belgrade Nikola Tesla Airport",
+  "ident": "LYBE",
+  "latitude_deg": 44.818401,
+  "longitude_deg": 20.309099
+ },
+ {
+  "name": "Slovakia",
+  "airport": "M. R. Štefánik Airport",
+  "ident": "LZIB",
+  "latitude_deg": 48.1702,
+  "longitude_deg": 17.2127
+ },
+ {
+  "name": "Slovenia",
+  "airport": "Ljubljana Jože Pučnik Airport",
+  "ident": "LJLJ",
+  "latitude_deg": 46.223701,
+  "longitude_deg": 14.4576
+ },
+ {
+  "name": "Spain",
+  "airport": "Adolfo Suárez Madrid–Barajas Airport",
+  "ident": "LEMD",
+  "latitude_deg": 40.493407,
+  "longitude_deg": -3.572249
+ },
+ {
+  "name": "Sweden",
+  "airport": "Stockholm-Arlanda Airport",
+  "ident": "ESSA",
+  "latitude_deg": 59.64849,
+  "longitude_deg": 17.928829
+ },
+ {
+  "name": "Switzerland",
+  "airport": "Zürich Airport",
+  "ident": "LSZH",
+  "latitude_deg": 47.458056,
+  "longitude_deg": 8.548056
+ },
+ {
+  "name": "Turkey",
+  "airport": "İstanbul Airport",
+  "ident": "LTFM",
+  "latitude_deg": 41.274874,
+  "longitude_deg": 28.732136
+ },
+ {
+  "name": "United Kingdom",
+  "airport": "London Heathrow Airport",
+  "ident": "EGLL",
+  "latitude_deg": 51.470748,
+  "longitude_deg": -0.459909
+ }
+]

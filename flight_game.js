@@ -44,62 +44,48 @@ let previous_location = ["Finland"]
 let route_records_player = ["EFHK", "EFHK"];  // dumm fix related to index and police lication for now
 let round_counter = 1;
 
-async function get_airport_data() {
-    try {
-        let request = await fetch("http://127.0.0.1:5000/all_airports");
+// Serverless version: airport data ships with the site (airports.json, built from the
+// public-domain OurAirports dataset) and the "nearest airport" check runs in the browser.
+// The original Flask + MySQL backend is kept in flight_game.py for reference.
+let airport_cache = null;
 
-        if (request.status === 200) {
-            let response = await request.json();
-            return response
-        }
-    } catch(error) {
-        console.log(error);
+async function get_airport_data() {
+    if (airport_cache === null) {
+        let request = await fetch("airports.json");
+        airport_cache = await request.json();
     }
+    return airport_cache;
 }
 
+// Great-circle distance in km (haversine)
+function distance_km(lat1, lon1, lat2, lon2) {
+    const R = 6371;
+    const rad = deg => deg * Math.PI / 180;
+    const dLat = rad(lat2 - lat1);
+    const dLon = rad(lon2 - lon1);
+    const a = Math.sin(dLat / 2) ** 2 + Math.cos(rad(lat1)) * Math.cos(rad(lat2)) * Math.sin(dLon / 2) ** 2;
+    return 2 * R * Math.asin(Math.sqrt(a));
+}
 
-
-//Calculates the distance between to choose the nearest one for the police
+// The police go to the option nearest to the player's previous location
 async function run_airport_distance(locations_to_choose, route_records) {
-    try {
-
-        //Have to add parameters to fetch, and use POST to send objects to the backend
-        let request = await fetch("http://127.0.0.1:5000/run_airport_distance", {
-            method: "POST",    //the http request POST
-            headers: {
-                "Content-Type": "application/json"  //Sets the media-type (format) so that the backend can interpret the data
-            },
-            //Content of what we are sending
-            //Have to change the objects to strings
-            //Json.stringify can change any JS datatype to a string
-            body: JSON.stringify({
-                route_records: route_records,
-                locations_to_choose: locations_to_choose
-            })
-
-        });
-
-        if (request.status === 200) {
-            let response = await request.json();
-            return response;
+    let current = await get_current_location(route_records.at(-2));
+    let nearest_city = null;
+    let min_distance = Infinity;
+    for (let value of locations_to_choose) {
+        let d = distance_km(current.latitude_deg, current.longitude_deg, value.latitude_deg, value.longitude_deg);
+        if (d < min_distance) {
+            min_distance = d;
+            nearest_city = [value.latitude_deg, value.longitude_deg];
         }
-    } catch(error) {
-        console.log(error);
     }
+    return nearest_city;
 }
 
 async function get_current_location(icao_code) {
-    try {
-        let request = await fetch("http://127.0.0.1:5000/get_current_location/" + icao_code);
-
-        if (request.status === 200) {
-            let response = await request.json();
-            return response;
-        }
-
-    } catch(error) {
-        console.log(error);
-    }
+    let data = await get_airport_data();
+    let airport = data.find(a => a.ident === icao_code);
+    return {latitude_deg: airport.latitude_deg, longitude_deg: airport.longitude_deg};
 }
 
 function move_map_to_location(map, lat,lon) {
