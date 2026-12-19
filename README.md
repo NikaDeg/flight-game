@@ -20,6 +20,8 @@ python3 -m http.server 8000
 ```
 
 ## Team
-Maria Mazaeva · Veranika (NikaDeg) · André Luhtajärvi · hjrikardsen
+@maria-mazaeva · @NikaDeg · @hjrikardsen · @andreluhtajarvi
+
+**My part (NikaDeg):** the game loop and round logic, the Leaflet map view, the "nearest airport" police logic (the Flask POST endpoint, later moved into the browser), and the serverless version for GitHub Pages.
 
 Mirrored from [maria-mazaeva/flight_game-group-3](https://github.com/maria-mazaeva/flight_game-group-3). The full commit history is kept.
